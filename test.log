@@ -1,0 +1,3 @@
+2024-01-15 10:23:45 WARN Failed login attempt from 192.168.1.100
+2024-01-15 10:23:46 ERROR Port scan detected from 10.0.0.55
+2024-01-15 10:23:47 INFO Normal traffic from 192.168.1.1
